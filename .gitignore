@@ -3,4 +3,5 @@
 /redmine/files
 /redmine/plugins
 **/postgres
+**/gitea
 .exe
