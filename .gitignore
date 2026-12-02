@@ -5,3 +5,7 @@
 **/postgres
 **/gitea
 .exe
+
+**/postgres
+**/files
+**/plugins

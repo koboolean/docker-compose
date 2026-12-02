@@ -11,7 +11,7 @@ services:
       - ./postgres:/var/lib/postgresql/data
 
   redmine:
-    image: redmine-redmine:latest
+    image: redmine:6.1.2
     container_name: redmine-app
     depends_on:
       - postgres
@@ -20,8 +20,10 @@ services:
       - "8086:3000"
     volumes:
       - ./files:/usr/src/redmine/files
+      - ./plugins:/usr/src/redmine/plugins
     environment:
       REDMINE_DB_POSTGRES: postgres
       REDMINE_DB_DATABASE: redmine
       REDMINE_DB_USERNAME: redmine
       REDMINE_DB_PASSWORD: redmine
+      REDMINE_PLUGINS_MIGRATE: "true"
