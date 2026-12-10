@@ -1,11 +1,1 @@
-.idea
-
-/redmine/files
-/redmine/plugins
-**/postgres
-**/gitea
-.exe
-
-**/postgres
-**/files
-**/plugins
+.env
